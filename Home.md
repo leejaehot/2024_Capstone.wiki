@@ -1,0 +1,6 @@
+![1p_12](https://github.com/leejaehot/2024_Capstone/assets/105413415/c302743e-7583-4fce-b15c-8397451d98f8)
+![1p_21](https://github.com/leejaehot/2024_Capstone/assets/105413415/9dccbc94-a783-4dde-b3bd-9d7c3a85b24e)
+![1p_17](https://github.com/leejaehot/2024_Capstone/assets/105413415/7229385e-8825-4eaa-867a-aa2bbec526f9)
+![2p_24](https://github.com/leejaehot/2024_Capstone/assets/105413415/9a1c9d1d-9221-46d8-9196-52af899d9a11)
+![3p_29](https://github.com/leejaehot/2024_Capstone/assets/105413415/0cca366d-b6fa-4962-83e4-2e65ac332c7c)
+![1p_34](https://github.com/leejaehot/2024_Capstone/assets/105413415/82dcffb5-4d71-479f-91d2-69e2c0f927c2)
